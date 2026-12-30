@@ -1,0 +1,31 @@
+# Ecosystem roadmap
+
+This roadmap tracks shared project work independently of individual learning schedules. The owner has accepted the architectural direction in KD-001 through KD-018. Acceptance establishes design intent. Implementation and validation require separate evidence.
+
+## Milestones
+
+| Milestone | Intended outcome | Status |
+| --- | --- | --- |
+| M00 — Architecture Foundation | Establish the ecosystem design baseline. | Direction accepted |
+| M01 — Ecosystem Foundation | Establish the catalog, governance, architecture documentation and shared standards. | In progress |
+| M02 — Knowledge Domain Classification | Define domain boundaries and classify knowledge for discovery. | Planned |
+| M03 — Personal Learning Foundation | Establish separate, learner-controlled records and workflows. | Planned |
+| M04 — DevSecOps Learning Path Refactoring | Organize the path around competencies and references to canonical resources. | Planned |
+| M05 — Initial Curriculum Development | Develop initial units, practice activities and assessments. | Planned |
+| M06 — AI Learning Workflow Validation | Check mentoring, evidence review and authorized state updates in practice. | Planned |
+| M07 — Active Learning Operations | Apply the learning and review workflows in ongoing use. | Planned |
+| M08 — Continuous Ecosystem Improvement | Use feedback and evidence to refine resources, standards and workflows. | Planned |
+
+## M01 implementation batches
+
+| Batch | Deliverable | Status |
+| --- | --- | --- |
+| M01-A — Repository, Charter, Licensing and Governance Foundation | [Foundation documents](../CHANGELOG.md) | Conditionally accepted for continued local implementation |
+| M01-B — Architecture Documentation and KD-001–018 | [Architecture overview](architecture.md) and [decision records](decisions/README.md) | Conditionally accepted for continued local implementation |
+| M01-C — Knowledge and Curriculum Standards | [Standards for authoring, review and maintenance](architecture.md#standards) | Conditionally accepted for continued local implementation |
+| M01-D — Registries and Reusable Templates | Support discovery and consistent authoring. | Pending |
+| M01-E — Foundation Validation | Check the foundation against the accepted decisions and record findings. | Pending |
+
+M01-A through M01-C received conditional acceptance following report-based reviews. The initial Git checkpoint supports development across devices. Official releases require a separate decision.
+
+Record completion only when the deliverables and validation results support it. Owner review precedes the next batch. Independent architecture review and final foundation validation remain pending. Publication requires explicit owner authorization.
