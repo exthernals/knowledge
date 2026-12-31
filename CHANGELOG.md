@@ -19,3 +19,4 @@
 - Recorded CP-001 and linked the registry, taxonomy and template guides from the foundation documentation.
 - Validated the M01 foundation locally against the accepted decisions and standards. Checked links, YAML, licensing integrity and a hypothetical cross-domain learning scenario in memory.
 - Clarified first-domain registration, definition lookup at pinned revisions and template portability. Added verification scope to source and certification starters.
+- Recorded owner acceptance of M01-A through M01-E and completion of M01 — Ecosystem Foundation. Local validation passed with documented non-blocking limitations deferred to later milestones. CP-002 remains pending, M02 has yet to start and no official release has been published.

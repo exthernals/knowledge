@@ -12,9 +12,9 @@ The accepted design connects independently maintained domain repositories throug
 
 ## Development status
 
-EKE is under active development. The M00 architectural direction is accepted. M01-A through M01-D are conditionally accepted following report-based reviews. The M01 foundation has been validated locally and awaits final owner acceptance. M01-E is ready for review. CP-001 is complete and CP-002 is pending.
+EKE is under active development. The M00 architectural direction is accepted. **M01 — Ecosystem Foundation is complete.** The project owner accepted M01-A through M01-E after architecture review. Local foundation validation passed with documented non-blocking limitations deferred to their respective milestones.
 
-The initial Git checkpoint is for development synchronization only. It carries no release designation. Architectural acceptance establishes design intent. Implementation and validation require separate evidence. Domain curricula, learning paths and certification mappings are planned.
+CP-001 is complete. CP-002 is pending. M02 — Knowledge Domain Classification has yet to start. No official release has been published. Domain curricula, learning paths and certification mappings are planned.
 
 - [Project charter](docs/charter.md) explains the educational goals and ownership boundaries.
 - [Architecture overview](docs/architecture.md) describes the ecosystem and its implementation boundaries.

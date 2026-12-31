@@ -7,8 +7,8 @@ This roadmap tracks shared project work independently of individual learning sch
 | Milestone | Intended outcome | Status |
 | --- | --- | --- |
 | M00 — Architecture Foundation | Establish the ecosystem design baseline. | Direction accepted |
-| M01 — Ecosystem Foundation | Establish the catalog, governance, architecture documentation and shared standards. | Validated locally, awaiting final owner acceptance |
-| M02 — Knowledge Domain Classification | Define domain boundaries and classify knowledge for discovery. | Planned |
+| M01 — Ecosystem Foundation | Establish the catalog, governance, architecture documentation and shared standards. | Completed |
+| M02 — Knowledge Domain Classification | Define domain boundaries and classify knowledge for discovery. | Not started |
 | M03 — Personal Learning Foundation | Establish separate, learner-controlled records and workflows. | Planned |
 | M04 — DevSecOps Learning Path Refactoring | Organize the path around competencies and references to canonical resources. | Planned |
 | M05 — Initial Curriculum Development | Develop initial units, practice activities and assessments. | Planned |
@@ -20,14 +20,14 @@ This roadmap tracks shared project work independently of individual learning sch
 
 | Batch | Deliverable | Status |
 | --- | --- | --- |
-| M01-A — Repository, Charter, Licensing and Governance Foundation | [Foundation documents](../CHANGELOG.md) | Conditionally accepted for continued local implementation |
-| M01-B — Architecture Documentation and KD-001–018 | [Architecture overview](architecture.md) and [decision records](decisions/README.md) | Conditionally accepted for continued local implementation |
-| M01-C — Knowledge and Curriculum Standards | [Standards for authoring, review and maintenance](architecture.md#standards) | Conditionally accepted for continued local implementation |
+| M01-A — Repository, Charter, Licensing and Governance Foundation | [Foundation documents](../CHANGELOG.md) | Accepted |
+| M01-B — Architecture Documentation and KD-001–018 | [Architecture overview](architecture.md) and [decision records](decisions/README.md) | Accepted |
+| M01-C — Knowledge and Curriculum Standards | [Standards for authoring, review and maintenance](architecture.md#standards) | Accepted |
 | CP-001 — Initial Git Checkpoint | Shared development baseline for M01-A through M01-C. | Completed |
-| M01-D — Registries and Reusable Templates | [Registries](../registry/README.md), [taxonomy](../taxonomy/README.md) and [authoring templates](../templates/README.md) | Conditionally accepted for continued local implementation |
-| M01-E — Foundation Validation | Review the foundation against the accepted decisions and test a hypothetical learning scenario. | Ready for owner review |
+| M01-D — Registries and Reusable Templates | [Registries](../registry/README.md), [taxonomy](../taxonomy/README.md) and [authoring templates](../templates/README.md) | Accepted |
+| M01-E — Foundation Validation | Review the foundation against the accepted decisions and test a hypothetical learning scenario. | Accepted |
 | CP-002 — Foundation Checkpoint | Record the reviewed foundation on the development branch after authorization. | Pending |
 
-M01-A through M01-D received conditional acceptance following report-based reviews. CP-001 supports development across devices. No official release has been issued.
+The project owner accepted M01-A through M01-E following architecture review and M01-E validation. Local foundation validation passed with documented non-blocking limitations. The review covered the foundation documents, empty registries, reusable templates and a hypothetical learning scenario in memory.
 
-Local validation covers the foundation documents, empty registries and reusable templates. Production domain classification and later milestones remain unstarted. Owner acceptance precedes the next milestone. Checkpoint operations and publication require explicit owner authorization.
+Local validation passed with documented non-blocking limitations. Production integration, provider verification and case-specific rights clearance remain deferred to their respective milestones or publication reviews. CP-002 is pending. No official release has been published. Checkpoint operations and publication require explicit owner authorization.
