@@ -1,0 +1,12 @@
+# Group modules within a curriculum. Difficulty describes the material.
+id: null
+curriculum_id: null
+title: null
+difficulty: null # Foundations, Applied Practice or Advanced Practice
+learning_outcomes: [] # Use key and outcome when referenced individually.
+module_ids: [] # Recommended sequence.
+competency_targets:
+  - competency_id: null
+    minimum_proficiency: null
+completion_requirements: []
+assessment_ids: [] # Where applicable.

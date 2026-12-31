@@ -4,7 +4,7 @@ The Exthernals Knowledge Ecosystem (EKE) connects open educational material, evi
 
 ## Current scope
 
-The local catalog contains the charter, contribution and licensing policies, roadmap, accepted architecture records and authoring standards. The federation, registries, curricula, paths, learner workflows and AI integrations are planned. The [roadmap](roadmap.md) tracks delivery and review.
+The catalog contains the charter, contribution and licensing policies, roadmap, accepted architecture records and authoring standards. The [registries](../registry/README.md) and [taxonomy](../taxonomy/README.md) define empty discovery and classification lists. The [templates](../templates/README.md) guide authors in the owning repositories. Federation, production entries, curricula, paths, learner workflows and AI integrations are planned. The [roadmap](roadmap.md) tracks delivery and review.
 
 The design prioritizes affordable access, independent practice, credible evidence and the ability to reuse learning across contexts. It keeps personal and commercial responsibilities separate from public knowledge.
 
@@ -62,7 +62,7 @@ The default is one private repository per learner for plans, progress, competenc
 
 ## Storage and continuity
 
-Markdown carries readable explanations. YAML is planned for structured definitions, relationships and state. Git provides version history once changes are recorded. [KD-007](decisions/KD-007.md)
+Markdown carries readable explanations. YAML represents structured definitions and relationships in the starters. Learner state remains deferred. Git records the checkpoint history. [KD-007](decisions/KD-007.md)
 
 Stable namespaced identifiers preserve references across moves and renames. Pin revisions where reproducibility matters. Assess how changes affect prior evidence before requiring reassessment. [KD-008](decisions/KD-008.md) · [KD-009](decisions/KD-009.md)
 

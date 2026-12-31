@@ -1,0 +1,35 @@
+# Map public provider objectives to independently authored learning.
+id: null
+canonical_owner: null
+official_name: null
+issuing_organization: null
+domain_ids: []
+provider_classification: null # Where available.
+provider_url: null
+blueprint_revision: null # Where available.
+publication_date: null # Where available.
+source_snapshot: null # Required for unversioned objectives.
+verification_status: draft
+verification_scope: null # Required for verified material.
+verification_date: null # After review.
+verification_method: null # After review.
+known_limitations: []
+eligibility_requirements: null
+experience_requirements: null
+examination_format: null # Only if verified.
+renewal_requirements: null # Where relevant.
+mapping_revision: null # When mapped.
+mappings:
+  - objective_reference: null # Official URL and objective locator.
+    curriculum_id: null
+    content_revision: null
+    competency_ids: []
+    assessment_ids: []
+    # not_mapped, planned, partially_covered, covered or validated
+    coverage_status: not_mapped
+    known_gaps: []
+    review_basis: null # Required for validated coverage.
+coverage_methodology: # Required for calculations.
+  objective_scope: null
+  denominator: null
+  method: null

@@ -1,0 +1,43 @@
+# Shared path. Component order suggests progression.
+id: null
+canonical_owner: null
+title: null
+description: null
+version: null # When versioned.
+purpose: null
+scope: null
+target_audience: null
+domain_ids: []
+entry_requirements: []
+competency_targets:
+  - competency_id: null
+    minimum_proficiency: null
+prerequisites:
+  - target_id: null
+    content_revision: null # Or use a repository revision lock.
+    minimum_proficiency: null # Competency targets only.
+components:
+  - target_id: null
+    content_revision: null # Or use a repository revision lock.
+    requirement: null # mandatory, elective or supplementary
+    elective_group: null # For electives only.
+elective_rules: [] # Required choices per group.
+learning_outcomes: [] # Use key and outcome when referenced individually.
+milestones: [] # Name the outcome and evidence for each.
+integration_activities:
+  - key: null
+    purpose: null
+    activity_type: null
+    competency_ids: []
+    instructions: null # Or link to instructions.
+    required_resources: []
+    expected_output: null # Where applicable.
+    estimated_effort: null # Where practical.
+exit_requirements: []
+assessment_ids: []
+capstone_assessment_id: null # Where appropriate.
+estimated_effort: null
+certification_ids: [] # Optional mapping references.
+definition_files: [] # Local unit IDs and root-relative files when separate.
+external_sources: [] # Optional ID and repository URL pairs for ambiguous hosts.
+revision_locks: [] # For pinned dependencies.

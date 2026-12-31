@@ -1,0 +1,20 @@
+# Define a capability and its evidence. Use the competency standard's scale.
+id: null
+canonical_owner: null
+title: null
+description: null
+scope: null
+context: null
+learning_outcomes: []
+# 0 Not Demonstrated, 1 Awareness, 2 Understanding, 3 Guided Application,
+# 4 Independent Application, 5 Advanced Application. No learner ratings here.
+performance_expectations:
+  - minimum_proficiency: null
+    observable_performance: null
+assessment_ids: []
+expected_evidence: []
+prerequisites:
+  - target_id: null
+    content_revision: null # Or use a repository revision lock.
+    minimum_proficiency: null # Competency targets only.
+certification_ids: [] # Optional mapping references.

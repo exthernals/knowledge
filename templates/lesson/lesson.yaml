@@ -1,0 +1,40 @@
+# Pair with lesson.md. Keep the lesson title and structured facts here.
+id: null
+canonical_owner: null
+title: null
+description: null
+difficulty: null # Foundations, Applied Practice or Advanced Practice
+content_revision: null # When tracked.
+classification:
+  domain_id: null
+  subdomain_key: null # Optional.
+  topic_keys: [] # Optional.
+  concept_keys: [] # Optional.
+learning_context: null
+prerequisites:
+  - target_id: null
+    content_revision: null # Or use a repository revision lock.
+    minimum_proficiency: null # Competency targets only.
+objectives:
+  - key: null
+    outcome: null # Observable action, conditions and result.
+    competency_ids: []
+learning_materials: [] # Resource links or local reference numbers.
+activities:
+  - key: null
+    purpose: null
+    activity_type: null
+    objective_keys: []
+    instructions: null # Link to the keyed task in lesson.md.
+    required_resources: [] # Reference materials by number or link.
+    expected_output: null # Where applicable, reference the task output.
+    estimated_effort: null # Where practical.
+assessment_coverage:
+  - assessment_id: null
+    objective_keys: []
+    expected_evidence: [] # Reference the assessment criteria.
+completion_requirements: []
+estimated_effort: null # Where practical.
+reference_numbers: [] # Match numbered citations in lesson.md.
+verification_status: draft
+verification_record: null # Required for verified content.

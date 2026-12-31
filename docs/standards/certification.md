@@ -46,7 +46,7 @@ Check the official revision, objective granularity, competency references, asses
 
 ## Limits and deferred work
 
-Provider selection, registry entries and mapping schemas are deferred.
+Use the [certification registry guide](../../registry/README.md#certifications) and [mapping starter](../../templates/certification/certification.yaml). Provider selection, production entries and formal mapping schemas are deferred.
 
 ## Related standards
 

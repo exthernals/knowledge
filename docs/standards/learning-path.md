@@ -50,7 +50,7 @@ Trace each exit requirement to a competency, minimum proficiency and assessment.
 
 ## Limits and deferred work
 
-Path schemas, personal planning and dependency resolution software are deferred.
+Use the [path starter](../../templates/learning-path/path.yaml) for shared definitions. Formal schemas, personal planning and dependency resolution software are deferred.
 
 ## Related standards
 

@@ -1,0 +1,22 @@
+# Primary domain curriculum. Include developed levels only.
+id: null
+canonical_owner: null
+title: null
+description: null
+domain_id: null
+version: null # When versioned.
+scope: null
+exclusions: []
+target_audience: null
+entry_requirements: []
+learning_outcomes: [] # Use key and outcome when referenced individually.
+level_ids: []
+competency_targets:
+  - competency_id: null
+    minimum_proficiency: null
+completion_requirements: []
+estimated_effort: null # Where practical.
+certification_ids: [] # Optional mapping references.
+definition_files: [] # Local unit IDs and root-relative files when separate.
+external_sources: [] # Optional ID and repository URL pairs for ambiguous hosts.
+revision_locks: [] # For pinned dependencies.

@@ -53,7 +53,7 @@ Check the catalog entry against the repository, test name uniqueness and inspect
 
 ## Limits and deferred work
 
-Exact layouts, templates and registry records belong to M01-D. Creation remains demand-driven.
+Use the [registry guide](../../registry/README.md) and [repository starters](../../templates/README.md) for the initial representation. Creation remains demand-driven.
 
 ## Related standards
 

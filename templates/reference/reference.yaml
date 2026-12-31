@@ -1,0 +1,18 @@
+# One source in a document's numbered reference list.
+reference_number: null
+author_or_issuer: null # When known.
+title: null
+publisher: null # Where applicable.
+publication_date: null # Or revision date.
+edition_or_version: null # Where applicable.
+locator: null # Section, page or objective.
+url: null # Where available.
+persistent_identifier: null # DOI or equivalent, if available.
+source_type: null
+supported_claims: []
+verification_status: draft
+verification_scope: null # Required for verified material.
+verification_date: null # After review.
+verification_method: null # After review.
+known_limitations: []
+rights: null # Applicable permissions, license and notices.

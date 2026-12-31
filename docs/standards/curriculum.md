@@ -73,7 +73,7 @@ Trace each objective through an activity, assessment criterion, expected evidenc
 
 ## Limits and deferred work
 
-Fragments illustrate logical information only. File layouts, templates and validation schemas are deferred.
+These fragments illustrate logical information only. Use the [authoring templates](../../templates/README.md) for reusable field names and layouts. Formal validation schemas remain deferred.
 
 ## Related standards
 

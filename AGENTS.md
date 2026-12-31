@@ -8,6 +8,8 @@ Before architecture-sensitive changes, read the [architecture overview](docs/arc
 
 Before authoring knowledge or curricula, inspect the relevant [standards](docs/architecture.md#standards), including [knowledge integrity](docs/standards/knowledge-integrity.md), [citation](docs/standards/citation.md) and [AI authoring](docs/standards/ai-authoring.md). Apply the [curriculum standard](docs/standards/curriculum.md) to instructional units.
 
+Read the [template guide](templates/README.md) before adapting a starter. Check [registry rules](registry/README.md) and [taxonomy](taxonomy/README.md) before editing discovery records. Keep examples separate from approved entries. Confirm authority and issuer allocation history before assigning identities.
+
 Keep changes within the authorized task and workspace. Respect canonical ownership and repository boundaries. Reference authoritative material rather than duplicating it. Prefer simple changes and avoid premature abstractions.
 
 ## Evidence and privacy

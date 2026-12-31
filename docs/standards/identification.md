@@ -43,7 +43,7 @@ Check the prefix, controlled type, registered issuer, positive padded accession 
 
 ## Limits and deferred work
 
-Namespace registration, allocation records and registry formats are deferred. These examples are unallocated.
+The [namespace guide](../../registry/README.md#namespaces) defines registration and issuer responsibilities. Actual allocations remain deferred. These examples are unallocated.
 
 ## Related standards
 

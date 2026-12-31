@@ -59,7 +59,7 @@ Match claims to source passages, review scope and limitations. Check that the st
 
 ## Limits and deferred work
 
-Review records can be maintained manually. Structured review schemas and automation are deferred.
+Review records can be maintained manually. The [reference starter](../../templates/reference/reference.yaml) records the scope and method of source checks. Formal review schemas and automation are deferred.
 
 ## Related standards
 

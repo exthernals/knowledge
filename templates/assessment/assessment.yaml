@@ -1,0 +1,28 @@
+# Public assessment definition. Use a rubric or explicit criteria.
+id: null
+canonical_owner: null
+scope: null # lesson, module, level, curriculum or cross-domain path
+scope_id: null
+method: null
+purpose: null # formative or summative
+instructions: null
+environment: null
+required_resources: []
+permitted_assistance: []
+rubric:
+  - key: null
+    objectives:
+      - target_id: null
+        objective_key: null
+    competency_ids: []
+    expected_evidence: []
+    required_performance: null
+    mandatory_critical: null # Set true or false.
+    points: null # Optional.
+# A failed or unverified mandatory critical criterion blocks a pass.
+passing_conditions: null
+scoring: # Optional. Remove for non-numeric assessment.
+  maximum_points: null
+  passing_threshold: null # 80 of 100 is optional.
+  rationale: null
+reassessment_guidance: null

@@ -1,0 +1,23 @@
+# Organize lessons by outcome. Component order is recommended.
+id: null
+curriculum_id: null
+level_id: null
+title: null
+scope: null
+learning_outcomes: [] # Use key and outcome when referenced individually.
+prerequisites:
+  - target_id: null
+    content_revision: null # Or use a repository revision lock.
+    minimum_proficiency: null # Competency targets only.
+components:
+  - lesson_id: null
+    content_revision: null # Or use a repository revision lock.
+    requirement: null # mandatory, elective or supplementary
+    elective_group: null # For electives only.
+elective_rules: [] # Required choices per group.
+competency_targets:
+  - competency_id: null
+    minimum_proficiency: null
+completion_requirements: []
+integration_assessment_ids: [] # Where appropriate.
+estimated_effort: null # Where practical.
